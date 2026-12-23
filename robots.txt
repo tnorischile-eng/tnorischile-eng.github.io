@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tnorischile-eng.github.io/sitemap-index.xml
